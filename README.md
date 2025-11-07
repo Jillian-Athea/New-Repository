@@ -3,6 +3,9 @@
 I am a passionate IT student at STI College, driven by a curiosity for technology and a love for writing. My journey involves delving into the world of computer science, exploring new ideas, and sharing my insights with the community.
 ![Jillian-Athea's Stats](https://github-readme-stats.vercel.app/api?username=Jillian-Athea&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)
 
+## Fun Fact
+I super duper duper love Cats!
+
 ## 🚀 About Me
 - 🔭 I'm currently pursuing my Bachelor's Degree in Information Technology at STI College.
 - 🌱 I’m currently learning Full Stack Web Development and API creation.
